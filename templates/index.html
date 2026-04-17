@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Admin LuPaFit</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* LOGIN */
+.login-box {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* DASHBOARD */
+#dashboard {
+    display: none;
+    width: 90%;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+/* MODAL */
+#modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000000aa;
+}
+
+.modal-content {
+    background: #1e293b;
+    padding: 20px;
+    width: 300px;
+    margin: 100px auto;
+    border-radius: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-box" id="loginBox">
+    <h2>Login ADM</h2>
+    <input type="text" id="usuario" placeholder="Usuário">
+    <input type="password" id="senha" placeholder="Senha">
+    <button id="loginBtn">Entrar</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+    <h1>Painel Administrativo</h1>
+    <button id="logoutBtn">Sair</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaUsuarios"></tbody>
+    </table>
+    <button onclick="irParaCadastro()">➕ Novo Usuário</button>
+</div>
+
+<!-- MODAL DE EDIÇÃO -->
+<div id="modal">
+    <div class="modal-content">
+        <h3>Editar Usuário</h3>
+
+        <input id="editNome" placeholder="Nome">
+        <input id="editCpf" placeholder="CPF">
+
+        <label>
+            <input type="checkbox" id="editAtivo"> Ativo
+        </label>
+
+        <button id="salvarBtn">Salvar</button>
+        <button id="fecharModal">Cancelar</button>
+    </div>
+    
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>

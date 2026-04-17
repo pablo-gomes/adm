@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E0E0E0;
+    height: 100vh;
+    background: url("../img/fundo2.jpg") no-repeat center center/cover;
+}
+main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column; 
+    border: solid 2px white;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 0 auto;
+    height: 60%;
+    width: 40%;
+    font-family: 'Inter', sans-serif;
+    gap: 10px;
+}
+h1{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 2px;
+    text-align: center;
+}
+input{
+    width: 100%;
+    height: 50px;
+    border: solid 2px white;
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1A1A1A;
+    color: #E0E0E0;
+}
+button{
+    width: 50%;
+    height: 50px;
+    border: solid 2px white;
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1A1A1A;
+    color: #E0E0E0;
+    align-self: center;
+    cursor: pointer;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 2px;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: #E0E0E0;
+    
+}
+
+.status {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.status.success {
+    background-color: rgba(0, 255, 0, 0.2);
+    border: 1px solid rgba(0, 255, 0, 0.5);
+    color: #90EE90;
+}
+
+.status.error {
+    background-color: rgba(255, 0, 0, 0.2);
+    border: 1px solid rgba(255, 0, 0, 0.5);
+    color: #FFB6C1;
+}
+
+.status.info {
+    background-color: rgba(0, 0, 255, 0.2);
+    border: 1px solid rgba(0, 0, 255, 0.5);
+    color: #ADD8E6;
+}
